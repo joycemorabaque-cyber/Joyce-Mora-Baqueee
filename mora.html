@@ -1,0 +1,376 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Maná - Sitio Oficial de Fans</title>
+    <style>
+        / ANIMACIONES Y EFECTOS INTERACTIVOS /
+        html {scroll-behavior: smooth; / Movimiento suave al hacer clic en el menú /}
+
+        / Animación en los botones del menú /
+        .boton-menu {
+            transition: all 0.4s ease;
+            display: inline-block;
+            padding: 8px 15px;
+            border-radius: 4px;}
+
+        .boton-menu:hover {background-color: #64FFDA;color: #0A192F !important;
+            transform: translateY(-3px);box-shadow: 0px 4px 12px rgba(100, 255, 218, 0.4);}
+
+        /Animación para las tarjetas de las secciones /
+        .tarjeta-animada {
+            transition: transform 0.4s ease, box-shadow 0.4s ease;}
+
+        .tarjeta-animada:hover { transform: translateY(-6px);box-shadow: 0px 10px 25px rgba(100, 255, 218, 0.2); }
+
+        / Animación de zoom suave para las imágenes de la galería /
+        .foto-galeria {transition: transform 0.4s ease, filter 0.4s ease;border-radius: 6px;}
+
+        .foto-galeria:hover {transform: scale(1.05);filter: brightness(1.1);}
+
+        / Animación para el botón de enviar /
+        .boton-enviar {transition: all 0.3s ease;}
+
+        .boton-enviar:hover {background-color: #64FFDA !important;color: #0A192F !important;transform: scale(1.05);box-shadow: 0px 0px 15px rgba(100, 255, 218, 0.6);}
+    </style>
+</head>
+
+<body bgcolor="#0A192F" text="#E2F1E7" link="#64FFDA" vlink="#8892B0">
+<!-- SECCIÓN 1: ENCABEZADO Y BANNER PRINCIPAL   -->
+   <center>
+<table width="100%" height="250" bgcolor="#020C1B" cellpadding="20" border="1" bordercolor="#172A45">
+<tr>
+<td align="center" valign="middle">
+
+<font face="Verdana" size="7" color="#64FFDA">
+    <b><u>MANÁ</u></b>
+</font>
+<br><br>
+<font face="Arial" size="5" color="#CCD6F6">
+    <i><b>El sonido inconfundible del rock latino</b></i>
+</font>
+<br>
+<font face="Arial" size="3" color="#8892B0">
+   <b>Conoce su trayectoria musica y legado!</b>
+</font>
+
+</td>
+</tr>
+</table>
+</center>
+
+<br>
+<!-- SECCIÓN 2: BARRA DE NAVEGACIÓN (5 BOTONES) -->
+<!-- Tabla que contiene los 5 botones funcionales con enlaces internos -->
+<table width="100%" bgcolor="#112240" cellpadding="12" border="1" bordercolor="#233554">
+<tr align="center">
+
+<td>
+<a href="#inicio" style="text-decoration:none;">
+    <font class="boton-menu" color="#64FFDA" face="Arial" size="4"><b>INICIO</b></font>
+</a>
+</td>
+
+<td>
+<a href="#biografia" style="text-decoration:none;">
+    <font class="boton-menu" color="#CCD6F6" face="Arial" size="4"><b>BIOGRAFÍA</b></font>
+</a>
+</td>
+
+<td>
+<a href="#galeria" style="text-decoration:none;">
+    <font class="boton-menu" color="#64FFDA" face="Arial" size="4"><b>GALERÍA</b></font>
+</a>
+</td>
+
+<td>
+<a href="#videos" style="text-decoration:none;">
+    <font class="boton-menu" color="#CCD6F6" face="Arial" size="4"><b>VIDEOS</b></font>
+</a>
+</td>
+
+<td>
+<a href="#contacto" style="text-decoration:none;">
+    <font class="boton-menu" color="#64FFDA" face="Arial" size="4"><b>CONTACTO</b></font>
+</a>
+</td>
+
+</tr>
+</table>
+
+<br><br>
+<center>
+
+<!-- SECCIÓN 3: INICIO Y REPRODUCTOR SPOTIFY    -->
+<table id="inicio" class="tarjeta-animada" width="90%" bgcolor="#112240" cellpadding="20" border="2" bordercolor="#233554">
+<tr>
+<td align="center">
+
+<font face="Georgia" size="6" color="#64FFDA">
+    <b><u>ESCUCHA SU MÚSICA EN SPOTIFY</u></b>
+</font>
+<br><br>
+
+<font face="Arial" size="4" color="#8892B0">
+    Canción destacada: <i>"Mi Verdad" (feat. Shakira)</i>
+</font>
+<br><br>
+<!-- Etiqueta iframe para incrustar el reproductor de Spotify -->
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/artist/7okwEbXzyT2VffBmyQBWLz?utm_source=generator&theme=0&si=b2780fe415b445d4" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</td>
+</tr>
+</table>
+
+<br><br>
+<!-- SECCIÓN 4: BIOGRAFÍA, PÁRRAFOS Y LISTAS    -->
+<table id="biografia" class="tarjeta-animada" width="90%" bgcolor="#0A192F" cellpadding="20" border="2" bordercolor="#172A45">
+<tr>
+<td>
+
+<center>
+<font face="Georgia" size="6" color="#64FFDA">
+    <b><u>BIOGRAFÍA Y TRAYECTORIA ARTÍSTICA</u></b>
+</font>
+</center>
+<br>
+<!-- Párrafo principal con formato de texto detallado -->
+<font face="Arial" size="4" color="#CCD6F6">
+    <b>Maná</b> es una banda mexicana de rock latino originaria de Guadalajara, Jalisco, fundada en 1986. Sus orígenes se remontan al grupo Sombrero Verde, que posteriormente dio paso a la formación de Maná. La agrupación comenzó con Fernando Olvera, conocido como Fher, como vocalista; Juan Calleros en el bajo; Ulises Calleros en la guitarra y Álex González en la batería.
+En 1987 publicó su primer álbum, titulado Maná. Posteriormente, en 1989, lanzó Falta Amor, producción que impulsó su reconocimiento gracias a la canción "Rayando el Sol". Sin embargo, uno de los momentos más importantes de su carrera llegó en 1992 con el álbum ¿Dónde Jugarán los Niños?, que alcanzó un gran éxito internacional e incluyó canciones reconocidas como "Vivir sin Aire", "Oye Mi Amor" y "De Pies a Cabeza".
+A lo largo de los años, Maná continuó desarrollando su estilo musical mediante la combinación del rock con ritmos latinos y caribeños. Entre sus producciones más destacadas se encuentran Cuando los Ángeles Lloran (1995), Sueños Líquidos (1997), Revolución de Amor (2002), Amar es Combatir (2006), Drama y Luz (2011) y Cama Incendiada (2015).
+Su trayectoria también se ha caracterizado por importantes giras internacionales, colaboraciones con artistas reconocidos y numerosos premios, entre ellos cuatro premios Grammy y siete Latin Grammy, Además de su carrera musical, en 1996 creó junto a sus integrantes la Fundación Ecológica Selva Negra, dedicada a promover la conservación del medioambiente.
+Actualmente, Maná es reconocida como una de las bandas más representativas del rock latino, gracias a su aporte musical y a su influencia en distintas generaciones.<br><br>
+
+<font face="Arial" size="4" color="#CCD6F6">
+    Con múltiples premios <u>Grammy</u> y <u>Grammy Latinos</u>, Maná destaca por su impacto musical con temas 
+    icónicos como <i>"Rayando el Sol"</i> y <i>"En el Muelle de San Blas"</i>, además de su activismo social 
+    a través de la <b>Fundación Selva Negra</b>.
+</font>
+
+<br><br><hr color="#233554"><br>
+<!-- Tabla interna organizando listas de canciones y álbumes -->
+<table width="100%" cellpadding="10" border="0">
+<tr>
+<!-- Lista no ordenada (ul) de canciones populares -->
+<td width="50%" valign="top" bgcolor="#112240">
+    <font face="Arial" size="5" color="#64FFDA">
+        <b><u>Canciones Más Populares</u></b>
+    </font>
+    <ul type="disc">
+        <li><font face="Arial" size="3" color="#CCD6F6">Rayando el Sol</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Oye Mi Amor</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Labios Compartidos</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Clavado en un Bar</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">En el Muelle de San Blas</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Mi Verdad (ft. Shakira)</font></li>
+    </ul>
+</td>
+<!-- Lista ordenada (ol) de álbumes históricos -->
+<td width="50%" valign="top" bgcolor="#112240">
+    <font face="Arial" size="5" color="#64FFDA">
+        <b><u>Álbumes Históricos</u></b>
+    </font>
+    <ol type="1">
+        <li><font face="Arial" size="3" color="#CCD6F6">¿Dónde Jugarán los Niños? (1992)</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Sueños Líquidos (1997)</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Revolución de Amor (2002)</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Amar es Combatir (2006)</font></li>
+        <li><font face="Arial" size="3" color="#CCD6F6">Drama y Luz (2011)</font></li>
+    </ol>
+</td>
+</tr>
+</table>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GB_2z2pNH2o?si=xidofbJULjXoStGi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+
+<br><br>
+<!-- SECCIÓN 5: GALERÍA DE FOTOS EN TABLAS      -->
+<table id="galeria" class="tarjeta-animada" width="90%" bgcolor="#112240" cellpadding="20" border="2" bordercolor="#233554">
+<tr>
+<td align="center">
+
+<font face="Georgia" size="6" color="#64FFDA">
+     <b><u>GALERÍA DE FOTOS - TRAYECTORIA</u></b>
+</font>
+<br><br>
+<!-- Primera tabla de galería usando etiquetas de imagen (img) -->
+<table width="100%" cellpadding="10" cellspacing="10" border="1" bordercolor="#172A45" bgcolor="#0A192F">
+<tr align="center">
+    <td width="33%">
+                <img class="foto-galeria" src="cantando.jpg" width="100%" height="180" alt="Maná cantando">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Maná cantando</b></font>
+    </td>
+    <td width="33%">
+        <img class="foto-galeria" src="imagenes.jpg" width="100%" height="180" alt="mana">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>mana</b></font>
+    </td>
+    <td width="33%">
+        <img class="foto-galeria" src="mana.jpg" width="100%" height="180" alt="Maná posando">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Maná posando</b></font>
+    </td>
+</tr>
+<tr align="center">
+    <td>
+        <img class="foto-galeria" src="images (1).jpg" width="100%" height="180" alt="Guitarras del grupo">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Guitarras del grupo</b></font>
+    </td>
+    <td>
+        <img class="foto-galeria" src="images.jpg" width="100%" height="180" alt="Vocalista">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Vocalista</b></font>
+    </td>
+    <td>
+        <img class="foto-galeria" src="legado.jpg" width="100%" height="180" alt="Legado musical">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Legado musical</b></font>
+    </td>
+</tr>
+</table>
+
+<br><br>
+
+<font face="Georgia" size="6" color="#64FFDA">
+    <b><u>GALERÍA DE FOTOS - TRAYECTORIA</u></b>
+</font>
+<br><br>
+<!-- Segunda tabla de galería con imágenes locales -->
+<table width="100%" cellpadding="10" cellspacing="10" border="1" bordercolor="#172A45" bgcolor="#0A192F">
+<tr align="center">
+    <td width="50%">
+        <img class="foto-galeria" src="images (2).jpg" width="100%" height="220" alt="Versión acústica">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Versión acústica</b></font>
+    </td>
+    <td width="50%">
+        <img class="foto-galeria" src="491465336_18402522880103543_4311251204016595032_n.jpg" width="100%" height="220" alt="Ecuador">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Mana en Ecuador</b></font>
+    </td>
+</tr>
+<tr align="center">
+    <td>
+        <img class="foto-galeria" src="fans.jpg" width="100%" height="220" alt="Equipo musical">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Equipo musical</b></font>
+    </td>
+    <td>
+        <img class="foto-galeria" src="491452824_18402522949103543_7871603352144066605_n.jpg" width="100%" height="220" alt="Encuentro con fans">
+        <br><font face="Arial" size="2" color="#64FFDA"><b>Encuentro con fans</b></font>
+    </td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+<br><br>
+<!-- SECCIÓN 6: VIDEOS (YOUTUBE Y LOCAL)        -->
+<table id="videos" class="tarjeta-animada" width="90%" bgcolor="#0A192F" cellpadding="20" border="2" bordercolor="#172A45">
+<tr>
+<td align="center">
+
+<font face="Georgia" size="6" color="#64FFDA">
+    <b><u>VIDEOS OFICIALES</u></b>
+</font>
+<br><br>
+
+<font face="Arial" size="4" color="#CCD6F6"><b>Video Oficial en YouTube: "Rayando El Sol"</b></font>
+<br><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bE3ABNHDnAc?si=d58Dp3aTlMxCVgP4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br><br><hr color="#233554"><br>
+
+<font face="Arial" size="4" color="#CCD6F6"><b>Video Local de Demostración:</b></font>
+<br><br>
+<video width="80%" height="300" controls>
+    <source src="Maná & Christian Nodal - Te Lloré Un Río (Video Oficial).mp4" type="video/mp4">
+    </video>
+</td>
+</tr>
+</table>
+
+<br><br>
+<!-- SECCIÓN 7: FORMULARIO Y CONTACTO           -->
+<table id="contacto" class="tarjeta-animada" width="90%" bgcolor="#112240" cellpadding="20" border="2" bordercolor="#233554">
+<tr>
+
+<td width="55%" valign="top" bgcolor="#0A192F">
+    <font face="Georgia" size="5" color="#64FFDA">
+        <b><u>FORMULARIO DE CONTACTO Y BOLETOS</u></b>
+    </font>
+    <br><br>
+
+    <form action="#" method="post">
+        <font face="Arial" size="3" color="#CCD6F6"><b>Nombre Completo:</b></font><br>
+        <input type="text" name="nombre" size="40" required><br><br>
+
+        <font face="Arial" size="3" color="#CCD6F6"><b>Correo Electrónico:</b></font><br>
+        <input type="email" name="correo" size="40" required><br><br>
+
+        <font face="Arial" size="3" color="#CCD6F6"><b>Ciudad de Interés:</b></font><br>
+        <select name="ciudad">
+            <option value="cdmx">Ecuador</option>
+            <option value="cdmx">Ciudad de México</option>
+            <option value="guadalajara">Guadalajara</option>
+            <option value="bogota">Bogotá</option>
+            <option value="buenosaires">Buenos Aires</option>
+            <option value="madrid">Madrid</option>
+        </select><br><br>
+
+        <font face="Arial" size="3" color="#CCD6F6"><b>Cantidad de Entradas:</b></font><br>
+        <select name="entradas">
+            <option value="1">1 Entrada</option>
+            <option value="2">2 Entrada</option>
+            <option value="3">3 Entradas</option>
+            <option value="4">4 Entradas</option>
+            <option value="5">5 Entradas</option>
+        </select><br><br>
+
+        <input class="boton-enviar" type="submit" value="ENVIAR SOLICITUD" style="background-color:#172A45; color:#64FFDA; font-weight:bold; padding:10px 20px; border:1px solid #64FFDA; cursor:pointer;">
+    </form>
+</td>
+
+<td width="45%" valign="middle" align="center" bgcolor="#112240">
+    <font face="Verdana" size="5" color="#64FFDA">
+        <b>¡ÚNETE AL FAN CLUB OFICIAL!</b>
+    </font>
+    <br><br>
+    <font face="Arial" size="3" color="#CCD6F6">
+        Recibe noticias exclusivas sobre la gira mundial de Maná, preventas de boletos y sorpresas especiales para los verdaderos fanáticos.
+    </font>
+</td>
+
+</tr>
+</table>
+
+<center>
+<table width="60%" bgcolor="#112240" cellpadding="15" border="1" bordercolor="#233554">
+<tr>
+<td align="center">
+    <font face="Georgia" size="5" color="#64FFDA">
+        <b><u>REDES Y ENLACES OFICIALES</u></b>
+    </font>
+    <br><br>
+    <font face="Arial" size="3" color="#CCD6F6">
+        Visita los canales oficiales de Maná y su club de fans en Ecuador[span_1](start_span)[span_1](end_span).
+    </font>
+    <br><br>
+    
+        <a href="https://manaecuador.wixsite.com/manaecuador" target="_blank" style="text-decoration:none;">
+        <font face="Arial" size="4" color="#64FFDA"><b>🌐 Web Oficial Maná Ecuador</b></font>
+    </a>
+    <br><br>
+
+    <!-- Enlace al Instagram Oficial de Maná -->
+    <a href="https://www.instagram.com/manaoficial" target="_blank" style="text-decoration:none; margin-right: 15px;">
+        <font face="Arial" size="4" color="#CCD6F6"><b>[ Instagram Oficial ]</b></font>
+    </a>
+    
+    <!-- Enlace al Sitio Web Oficial de Maná -->
+    <a href="https://www.mana.com.mx" target="_blank" style="text-decoration:none;">
+        <font face="Arial" size="4" color="#CCD6F6"><b>[ Web Oficial Maná ]</b></font>
+    </a>
+</td>
+</tr>
+</table>
+</center>    </a>
+</td>
+</tr>
+</table>
+</center>
+
+</body>
+</html>
